@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Conda
+.conda/
+
+# PyTorch
+*.pth
+*.pt
+checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Model cache
+.cache/
+cache/
+models/
+
+# Data (exclude large downloaded data)
+data/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models/
+
+# Results (optional - you may want to include some example results)
+results/*.json
+
+# Logs
+*.log
+wandb/
+runs/
+
+# API Keys
+.perspective_api_key
+*.key
+.env
+
+# Temporary files
+*.tmp
+tmp/
+temp/
